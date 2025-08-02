@@ -3,7 +3,6 @@
 import React, { useEffect, useState } from "react";
 import { IMultiSig } from "./IMultiSig";
 import { ethers } from "ethers";
-
 export default function DebugContracts() {
   const [contract, setContract] = useState<ethers.Contract | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -32,14 +31,14 @@ export default function DebugContracts() {
     try {
       if (typeof window === "undefined") return;
 
-      const contractAddress = "0x85bd1a76e588e2539fd450afd6255806e7026049";
+      const contractAddress = "0x7d088a8125b3fc3485fff3fb1885d285f9a22ddb";
       const rpcUrl = process.env.NEXT_PUBLIC_RPC_URL || '';
       const privateKey = process.env.NEXT_PUBLIC_PRIVATE_KEY || '';
       // const contractAddress = process.env.NEXT_PUBLIC_CONTRACT_ADDRESS;
       // const rpcUrl = process.env.NEXT_PUBLIC_RPC_URL;
       // const privateKey = process.env.NEXT_PUBLIC_PRIVATE_KEY;
 
-      if (!contractAddress || !rpcUrl || !privateKey) {
+      if (!contractAddress || !rpcUrl || !privateKey) 
         throw new Error("Missing environment variables. Please check your .env.local file");
       }
 
